@@ -1,5 +1,0 @@
-🎯 Starting browser: chromium
-🎯 Headless mode: False (headed=True)
-🌐 Navigating to: https://naveenautomationlabs.com/opencart
-📹 Tracing enabled - capturing screenshots and actions
-🧹 Closing browser context and stopping Playwright...
